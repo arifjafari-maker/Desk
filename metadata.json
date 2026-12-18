@@ -1,0 +1,6 @@
+{
+  "name": "SnapDesk",
+  "description": "Offline task distribution and local asset archive for creative teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
